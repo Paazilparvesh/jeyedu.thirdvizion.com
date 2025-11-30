@@ -33,13 +33,13 @@ export default function HeroSlider() {
   };
 
   return (
-    <div className="relative w-full h-[70vh] overflow-hidden select-none">
+    <div className="relative w-full h-[40vh] md:h-[70vh] overflow-hidden select-none -mb-10">
       <AnimatePresence initial={false} custom={direction.current}>
         <motion.img
           key={current}
           src={images[current]}
           alt="slide"
-          className="absolute top-7 left-0 w-full h-full object-contain"
+          className="absolute top-0 md:top-7 left-0 w-full h-full object-contain"
 
           custom={direction.current}
           initial={{ x: direction.current === 1 ? 200 : -200, opacity: 0 }}
@@ -58,7 +58,7 @@ export default function HeroSlider() {
       </AnimatePresence>
 
       {/* Arrows */}
-      <button
+      {/* <button
         onClick={prevSlide}
         className="absolute left-5 top-1/2 -translate-y-1/2 bg-white/40 text-black p-3 rounded-full hover:bg-white/60"
       >
@@ -70,7 +70,7 @@ export default function HeroSlider() {
         className="absolute right-5 top-1/2 -translate-y-1/2 bg-white/40 text-black p-3 rounded-full hover:bg-white/60"
       >
         ❯
-      </button>
+      </button> */}
 
       {/* Dots */}
       <div className="absolute bottom-5 w-full flex justify-center gap-2">
